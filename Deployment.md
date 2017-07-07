@@ -10,7 +10,8 @@ now rauchg/slackin --name=cg-slackin          \
 Deploy naked -> join. redirect:
 ```
 now timneutkens/now-redirect --name=cg-redirect \
--e REDIRECT_URL=https://join.cornwallgeeks.net
+-e REDIRECT_URL=https://join.cornwallgeeks.net \
+-e STATUS=307
 ```
 
 Remember to set scale options to 1 so they don't sleep and then alias the correct domains.
